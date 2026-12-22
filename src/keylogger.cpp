@@ -25,7 +25,7 @@ void on_key_event_combo_detector(KeyboardState& keyboard, DWORD vkCode, bool is_
 
 void handle_copy_paste(){
     // todo: get copy paste history
-    std::cout << "COMBO activated";
+    std::cout << "COMBO activated: copy paste" << '\n';
     
 }
 
