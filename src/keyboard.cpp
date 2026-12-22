@@ -11,7 +11,7 @@ std::wstring vkcode_to_unicode(DWORD vkCode){
     UINT scanCode = MapVirtualKey(vkCode, MAPVK_VK_TO_VSC);
 
     int cchBuf = 8;
-    int wFlags = 4;
+    int wFlags = 4; // 0x04 : Do no affect keyboard state; Possible: 0 - 1 - 4
 
     int result = ToUnicode(
         vkCode, 
