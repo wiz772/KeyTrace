@@ -2,7 +2,7 @@
 #include <iostream>
 
 #include "hook.h"
-#include "keyboard.h"
+#include "keylogger.h"
 
 LRESULT CALLBACK KeyboardProc(int nCode, WPARAM wParam, LPARAM lParam)
 {
