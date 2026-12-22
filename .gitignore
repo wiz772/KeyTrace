@@ -1,0 +1,44 @@
+
+# Compiled binaries
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.a
+*.so
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+obj/
+out/
+cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.suo
+
+# VS Code
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Debug
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
