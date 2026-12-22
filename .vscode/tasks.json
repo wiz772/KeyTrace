@@ -2,7 +2,7 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Build Port Scanner",
+            "label": "Build",
             "type": "shell",
             "command": "C:\\Program Files\\LLVM\\bin\\clang-cl.exe",
             "args": [
